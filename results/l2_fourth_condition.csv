@@ -1,0 +1,71 @@
+item,lineage,field,literal,anchor,fires_without_exclusion,reason
+1,lineage_01850,Image,*\HxTsr.exe,bare name or suffix,Y,one event can match both ['selection'] and filter_outlook
+3,lineage_03532,Image,*:\Program Files\PowerShell\7\pwsh.exe,protected path,Y,one event can match both ['selection'] and filter_main_pwsh
+8,lineage_03055,Image,\net.exe,other relative path,Y,one event can match both ['selection'] and filter1
+10,lineage_01872,CurrentDirectory,*:\WINDOWS\Temp\asgard2-agent\*,user-writable path,Y,"one event can match both ['selection_shell', 'selection_user'] and filter_optional_asgard"
+13,lineage_03018,Image,*\syncappvpublishingserver.exe,bare name or suffix,Y,one event can match both ['selection'] and filter
+14,lineage_00998,Image,C:\Windows\Microsoft.NET\Framework64*,protected path,Y,one event can match both ['selection'] and filter_main_assembly
+16,lineage_02643,Image,*:\Windows\SysWOW64\WindowsPowerShell\v1.0\powershell_ise.exe*,protected path,Y,one event can match both ['selection'] and filter_main_generic
+17,lineage_00415,Image,*\msiexec.exe,bare name or suffix,Y,one event can match both ['selection'] and filter
+18,lineage_03382,Image,*\slimbrowser.exe,bare name or suffix,Y,one event can match both ['selection'] and filter_main_slimbrowser
+19,lineage_00498,Image,*\setup.exe*,bare name or suffix,Y,"one event can match both ['current_version', 'current_version_base'] and filter_edge"
+21,lineage_04264,Image,*:\Windows\WinSxS\*,protected path,Y,one event can match both ['selection'] and filter_main_legit_location
+24,lineage_03018,Image,C:\Windows\SysWOW64\WindowsPowerShell\v1.0\powershell_ise.exe,protected path,Y,one event can match both ['selection'] and filter_main_powershell
+25,lineage_03036,Image,*\systeminfo.exe,bare name or suffix,Y,one event can match both ['selection'] and filter
+26,lineage_04244,Image,*\powerpnt.exe,bare name or suffix,Y,one event can match both ['selection'] and filter_optional_office
+31,lineage_02180,ParentImage,*\gc_worker.exe*,bare name or suffix,Y,"one event can match both ['encoded', 'selection'] and filter"
+33,lineage_00415,Image,*\wmic.exe,bare name or suffix,Y,one event can match both ['selection'] and filter
+34,lineage_03451,Image,*:\Program Files\Cylance\Desktop\CylanceSvc.exe,protected path,Y,one event can match both ['selection'] and filter_main_generic
+44,lineage_03092,TargetFilename,C:\Users\*,user-writable path,Y,one event can match both ['selection'] and filter_teams
+46,lineage_02676,ParentImage,*\services.exe,bare name or suffix,Y,one event can match both ['selection'] and filter
+47,lineage_04558,Image,*\adexplorer.exe,bare name or suffix,Y,one event can match both ['selection'] and filter
+49,lineage_00330,Application,\device\harddiskvolume*,other relative path,Y,one event can match both ['selection'] and filter_main_lsass
+53,lineage_00796,Image,*\WinRAR*,bare name or suffix,Y,one event can match both ['selection'] and filter
+56,lineage_00415,Image,*\psexec64.exe,bare name or suffix,Y,one event can match both ['selection'] and filter
+57,lineage_03127,Image,*\AppData\Local\Programs\Opera\*,user-writable path,Y,one event can match both ['selection'] and filter_optional_opera
+58,lineage_03036,Image,*\CompatTelRunner.exe,bare name or suffix,Y,one event can match both ['selection'] and filter
+65,lineage_02189,Image,*\ONENOTE.EXE,bare name or suffix,Y,one event can match both ['selection'] and filter_main_legit_names
+70,lineage_04244,TargetFilename,*\AppData\Roaming\Microsoft\Excel*,user-writable path,Y,one event can match both ['selection'] and filter
+71,lineage_03022,SourceImage,*\eclipse.exe,bare name or suffix,Y,one event can match both ['selection1'] and filter_eclipse
+75,lineage_02470,Application,*\thor64.exe,bare name or suffix,Y,"one event can match both ['selection', 'sourceRDP'] and filter_thor"
+76,lineage_03382,Image,*\opera.exe,bare name or suffix,Y,one event can match both ['selection'] and filter_main_opera
+77,lineage_00569,Image,*\psexec.exe,bare name or suffix,Y,one event can match both ['selection'] and filter
+80,lineage_00468,Image,*\vivaldi.exe,bare name or suffix,Y,one event can match both ['dns_request'] and browser_process
+81,lineage_03018,Image,*\powershell.exe,bare name or suffix,Y,one event can match both ['selection'] and filter
+84,lineage_02643,Image,*\Windows\system32\wbem\wmiprvse.exe,bare name or suffix,Y,one event can match both ['selection'] and filter1
+85,lineage_00415,Image,*\rundll32.exe,bare name or suffix,Y,one event can match both ['selection'] and filter
+88,lineage_02019,Image,*\firefox.exe,bare name or suffix,Y,one event can match both ['selection'] and filter_optional_browsers
+89,lineage_00976,Image,*\Terminals.exe,bare name or suffix,Y,one event can match both ['selection'] and filter
+101,lineage_00569,Image,*\conhost.exe,bare name or suffix,Y,one event can match both ['selection'] and filter
+107,lineage_03018,Image,C:\Windows\System32\SyncAppvPublishingServer.exe,protected path,Y,one event can match both ['selection'] and filter_main_generic
+113,lineage_00330,Application,C:\Windows\System32\lsass.exe,protected path,Y,one event can match both ['selection'] and filter_exact
+114,lineage_00976,Image,*\RemoteDesktopManager.exe,bare name or suffix,Y,one event can match both ['selection'] and filter
+120,lineage_00864,ParentImage,*\sdiagnhost.exe,bare name or suffix,Y,one event can match both ['selection'] and filter
+121,lineage_00976,Image,*\System32\dns.exe,bare name or suffix,Y,one event can match both ['selection'] and filter
+127,lineage_03036,Image,*\explorer.exe,bare name or suffix,Y,one event can match both ['selection'] and filter
+130,lineage_03018,Image,*:\Windows\SysWOW64\WindowsPowerShell\v1.0\powershell.exe,protected path,Y,one event can match both ['selection'] and filter_main_generic
+137,lineage_00569,Image,*\msiexec.exe,bare name or suffix,Y,one event can match both ['selection'] and filter
+139,lineage_03163,SourceImage,*\thor64.exe,bare name or suffix,Y,one event can match both ['selection'] and filter_thor
+141,lineage_01902,Image,C:\Users\*\AppData\Local\Microsoft\OneDrive\*\Microsoft.SharePoint.exe*,user-writable path,Y,one event can match both ['selection'] and filter
+144,lineage_03018,Image,*\WINDOWS\System32\sdiagnhost.exe,bare name or suffix,Y,one event can match both ['selection'] and filter
+145,lineage_01856,Image,*\psloglist64.exe,bare name or suffix,Y,one event can match both ['selection'] and filter
+148,lineage_03036,Image,*\SIHClient.exe,bare name or suffix,Y,one event can match both ['selection'] and filter
+153,lineage_03092,TargetFilename,*\Python27\Scripts\*,bare name or suffix,Y,one event can match both ['selection'] and filter_optional_python
+156,lineage_00415,Image,*\regsvr32.exe,bare name or suffix,Y,one event can match both ['selection'] and filter
+158,lineage_03022,SourceImage,*\Windows\System32\sdiagnhost.exe,bare name or suffix,Y,one event can match both ['selection1'] and filter
+159,lineage_02683,Image,*\AppData\Local\Microsoft\Teams\current\Teams.exe,user-writable path,Y,"one event can match both ['selection_opt_name', 'selection_parent'] and filter_teams"
+160,lineage_00115,Image,*\firefox.exe,bare name or suffix,Y,one event can match both ['selection'] and filter
+163,lineage_00902,SourceParentImage,*\Programs\Microsoft VS Code\*,bare name or suffix,Y,one event can match both ['selection'] and filter_vs
+164,lineage_00875,Image,*\repadmin.exe,bare name or suffix,Y,one event can match both ['selection'] and filter_main_repadmin
+170,lineage_02580,Image,*\setup.exe*,bare name or suffix,Y,one event can match both ['selection'] and filter_edge
+175,lineage_03036,Image,*\windows\system32\wbem\WMIADAP.exe,bare name or suffix,Y,one event can match both ['selection'] and filter
+178,lineage_01890,Image,*\microsoftedge.exe,bare name or suffix,Y,one event can match both ['selection'] and filter
+184,lineage_00415,Image,*\rundll32.exe,bare name or suffix,Y,one event can match both ['selection'] and filter
+185,lineage_03018,Image,*\powershell.exe,bare name or suffix,Y,one event can match both ['selection'] and filter
+190,lineage_04584,ParentImage,*\Windows\Temp\*,user-writable path,Y,one event can match both ['selection'] and filter_main_other
+198,lineage_02014,ParentImage,*\WebEx\WebexHost.exe,bare name or suffix,Y,one event can match both ['selection'] and filter_optional_webex
+199,lineage_03036,Image,*\Windows\System32\dispdiag.exe,bare name or suffix,Y,one event can match both ['selection'] and filter
+202,lineage_03382,Image,*\AppData\Local\Phoebe\*,user-writable path,Y,one event can match both ['selection'] and filter_main_phoebe
+204,lineage_00298,ParentImage,*\setup.exe,bare name or suffix,Y,one event can match both ['selection_werfault'] and filter_main_edge_update
+207,lineage_01585,TargetFilename,*.dotm,bare name or suffix,Y,one event can match both ['selection_word_paths'] and filter_exclude_word_ext
+208,lineage_02306,Image,*\msedgewebview2.exe,bare name or suffix,Y,one event can match both ['selection'] and filter_optional_edge_2

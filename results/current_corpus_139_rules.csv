@@ -1,0 +1,140 @@
+rule_file,category,title,excluded_field,excluded_value,anchor,synthesised_name,rename_detection_rule
+rules/windows/builtin/security/win_security_signal_sensitive_config_access.yml,builtin,File Access Of Signal Desktop Sensitive Data,ProcessName|endswith,\signal-portable.exe,bare-name,signal-portable.exe,no
+rules/windows/builtin/security/win_security_susp_lsass_dump_generic.yml,builtin,Potentially Suspicious AccessMask Requested From LSASS,ProcessName|contains|all,\avira_system_speedup.tmp,bare-name,avira_system_speedup.tmp,no
+rules/windows/builtin/security/win_security_user_driver_loaded.yml,builtin,Potential Privileged System Service Operation - SeLoadDriverPrivilege,ProcessName|endswith,\procexp.exe,bare-name,procexp.exe,no
+rules/windows/create_stream_hash/create_stream_hash_creation_internet_file.yml,create_stream_hash,Creation Of a Suspicious ADS File Outside a Browser Download,Image|endswith,\brave.exe,bare-name,brave.exe,no
+rules/windows/dns_query/dns_query_win_dns_server_discovery_via_ldap_query.yml,dns_query,DNS Server Discovery Via LDAP Query,Image|endswith,\MsMpEng.exe,bare-name,MsMpEng.exe,no
+rules/windows/dns_query/dns_query_win_domain_azurewebsites.yml,dns_query,DNS Query To AzureWebsites.NET By Non-Browser Process,Image|endswith,\safari.exe,bare-name,safari.exe,no
+rules/windows/dns_query/dns_query_win_remote_access_software_domains_non_browsers.yml,dns_query,DNS Query To Remote Access Software Domain From Non-Browser App,Image|endswith,\safari.exe,bare-name,safari.exe,no
+rules/windows/dns_query/dns_query_win_susp_external_ip_lookup.yml,dns_query,Suspicious DNS Query for IP Lookup Service APIs,Image|endswith,\brave.exe,bare-name,brave.exe,no
+rules/windows/file/file_access/file_access_win_susp_crypto_currency_wallets.yml,file,Access To Crypto Currency Wallets By Uncommon Applications,Image|endswith,\MpCopyAccelerator.exe,bare-name,MpCopyAccelerator.exe,no
+rules/windows/file/file_access/file_access_win_susp_process_access_browser_cred_files.yml,file,Suspicious File Access to Browser Credential Storage,Image|endswith,\Sputnik.exe,bare-name,Sputnik.exe,no
+rules/windows/file/file_event/file_event_win_creation_scr_binary_file.yml,file,Suspicious Screensaver Binary File Creation,Image|endswith,\Kindle.exe,bare-name,Kindle.exe,no
+rules/windows/file/file_event/file_event_win_desktop_ini_created_by_uncommon_process.yml,file,Desktop.INI Created by Uncommon Process,Image|startswith,C:\Users\,user-writable,,no
+rules/windows/file/file_event/file_event_win_initial_access_dll_search_order_hijacking.yml,file,Potential Initial Access via DLL Search Order Hijacking,Image|endswith,\cmd.exe,bare-name,cmd.exe,no
+rules/windows/file/file_event/file_event_win_net_cli_artefact.yml,file,Suspicious DotNET CLR Usage Log Artifact,Image|endswith,\rundll32.exe,bare-name,rundll32.exe,no
+rules/windows/file/file_event/file_event_win_notepad_plus_plus_persistence.yml,file,Potential Persistence Via Notepad++ Plugins,Image|startswith,\target.exe,bare-name,target.exe,no
+rules/windows/file/file_event/file_event_win_office_outlook_susp_macro_creation.yml,file,Suspicious Outlook Macro Created,Image|endswith,\outlook.exe,bare-name,outlook.exe,no
+rules/windows/file/file_event/file_event_win_office_startup_persistence.yml,file,Potential Persistence Via Microsoft Office Startup Folder,Image|endswith,\WINWORD.exe,bare-name,WINWORD.exe,no
+rules/windows/file/file_event/file_event_win_office_susp_file_extension.yml,file,File With Uncommon Extension Created By An Office Application,Image|endswith,\winword.exe,bare-name,winword.exe,no
+rules/windows/file/file_event/file_event_win_startup_folder_file_write.yml,file,Startup Folder File Write,Image|endswith,\ONENOTE.EXE,bare-name,ONENOTE.EXE,no
+rules/windows/file/file_event/file_event_win_susp_legitimate_app_dropping_in_uncommon_location.yml,file,Legitimate Application Writing Files In Uncommon Location,Image|endswith,\esentutl.exe,bare-name,esentutl.exe,no
+rules/windows/file/file_event/file_event_win_susp_legitimate_app_dropping_script.yml,file,Legitimate Application Dropped Script,Image|endswith,\mshta.exe,bare-name,mshta.exe,no
+rules/windows/file/file_event/file_event_win_susp_lnk_double_extension.yml,file,Suspicious LNK Double Extension File Created,Image|endswith,\excel.exe,bare-name,excel.exe,no
+rules/windows/file/file_event/file_event_win_susp_procexplorer_driver_created_in_tmp_folder.yml,file,Suspicious PROCEXP152.sys File Created In TMP,Image|contains,\procexp64.exe,bare-name,procexp64.exe,no
+rules/windows/file/file_event/file_event_win_sysinternals_livekd_driver_susp_creation.yml,file,LiveKD Driver Creation By Uncommon Process,Image|endswith,\livekd.exe,bare-name,livekd.exe,no
+rules/windows/file/file_event/file_event_win_sysinternals_procexp_driver_susp_creation.yml,file,Process Explorer Driver Creation By Non-Sysinternals Binary,Image|endswith,\procexp.exe,bare-name,procexp.exe,no
+rules/windows/file/file_event/file_event_win_sysinternals_procmon_driver_susp_creation.yml,file,Process Monitor Driver Creation By Non-Sysinternals Binary,Image|endswith,\procmon.exe,bare-name,procmon.exe,no
+rules/windows/file/file_event/file_event_win_vscode_tunnel_renamed_execution.yml,file,Renamed VsCode Code Tunnel Execution - File Indicator,Image|endswith,\code-tunnel.exe,bare-name,code-tunnel.exe,yes
+rules/windows/file/file_event/file_event_win_werfault_dll_hijacking.yml,file,Creation of WerFault.exe/Wer.dll in Unusual Folder,Image|endswith,\wuaucltcore.exe,bare-name,wuaucltcore.exe,no
+rules/windows/image_load/image_load_dll_azure_microsoft_account_token_provider_dll_load.yml,image_load,Potential Azure Browser SSO Abuse,Image|endswith,\AppData\Local\Microsoft\OneDrive\OneDrive.exe,user-writable,,no
+rules/windows/image_load/image_load_dll_credui_uncommon_process_load.yml,image_load,CredUI.DLL Loaded By Uncommon Process,Image|endswith,\opera_autoupdate.exe,bare-name,opera_autoupdate.exe,no
+rules/windows/image_load/image_load_dll_rstrtmgr_uncommon_load.yml,image_load,Load Of RstrtMgr.DLL By An Uncommon Process,Image|startswith,\OneDrive.Sync.Service.exe,bare-name,OneDrive.Sync.Service.exe,no
+rules/windows/image_load/image_load_dll_unsigned_node_load.yml,image_load,Unsigned .node File Loaded,Image|endswith,\Code.exe,bare-name,Code.exe,no
+rules/windows/image_load/image_load_dll_vssapi_susp_load.yml,image_load,Suspicious Volume Shadow Copy Vssapi.dll Load,Image|contains|all,\avira_system_speedup.tmp,bare-name,avira_system_speedup.tmp,no
+rules/windows/image_load/image_load_dll_vsstrace_susp_load.yml,image_load,Potentially Suspicious Volume Shadow Copy Vsstrace.dll Load,Image|contains|all,\avira_system_speedup.tmp,bare-name,avira_system_speedup.tmp,no
+rules/windows/image_load/image_load_side_load_goopdate.yml,image_load,Potential Goopdate.DLL Sideloading,Image|contains|all,\AppData\Local\Temp\GUM,user-writable,,no
+rules/windows/image_load/image_load_side_load_vcruntime140.yml,image_load,Potential Vcruntime140 DLL Sideloading,Image|startswith,C:\Users\,user-writable,,no
+rules/windows/image_load/image_load_susp_offreg_dll_load.yml,image_load,Potentially Suspicious Image Load of Offreg.dll,Image|startswith,\MsMpEng.exe,bare-name,MsMpEng.exe,no
+rules/windows/image_load/image_load_wsman_provider_image_load.yml,image_load,Suspicious WSMAN Provider Image Loads,Image|endswith,\mmc.exe,bare-name,mmc.exe,no
+rules/windows/network_connection/net_connection_win_domain_azurewebsites.yml,network_connection,Network Connection Initiated To AzureWebsites.NET By Non-Browser Process,Image|startswith,\maxthon.exe,bare-name,maxthon.exe,no
+rules/windows/network_connection/net_connection_win_domain_dead_drop_resolvers.yml,network_connection,New Connection Initiated To Potential Dead Drop Resolver Domain,Image|startswith,\maxthon.exe,bare-name,maxthon.exe,no
+rules/windows/network_connection/net_connection_win_domain_external_ip_lookup.yml,network_connection,Suspicious Network Connection to IP Lookup Service APIs,Image|endswith,\brave.exe,bare-name,brave.exe,no
+rules/windows/network_connection/net_connection_win_domain_google_api_non_browser_access.yml,network_connection,Suspicious Non-Browser Network Communication With Google API,Image|endswith,\brave.exe,bare-name,brave.exe,no
+rules/windows/network_connection/net_connection_win_domain_notion_api_susp_communication.yml,network_connection,Potentially Suspicious Network Connection To Notion API,Image|endswith,\brave.exe,bare-name,brave.exe,no
+rules/windows/network_connection/net_connection_win_domain_telegram_api_non_browser_access.yml,network_connection,Suspicious Non-Browser Network Communication With Telegram API,Image|endswith,\brave.exe,bare-name,brave.exe,no
+rules/windows/network_connection/net_connection_win_rdp_outbound_over_non_standard_tools.yml,network_connection,Outbound RDP Connections Over Non-Standard Tools,Image|endswith,\RDCMan.exe,bare-name,RDCMan.exe,no
+rules/windows/network_connection/net_connection_win_susp_outbound_smtp_connections.yml,network_connection,Suspicious Outbound SMTP Connections,Image|endswith,\thunderbird.exe,bare-name,thunderbird.exe,no
+rules/windows/pipe_created/pipe_created_powershell_alternate_host_pipe.yml,pipe_created,Alternate PowerShell Hosts Pipe,Image|contains|all,\pwsh.exe,bare-name,pwsh.exe,no
+rules/windows/process_access/proc_access_win_hktl_sysmonente.yml,process_access,HackTool - SysmonEnte Execution,SourceImage|endswith,\MsMpEng.exe,bare-name,MsMpEng.exe,no
+rules/windows/process_access/proc_access_win_lsass_susp_access_flag.yml,process_access,Potentially Suspicious GrantedAccess Flags On LSASS,SourceImage|endswith,\MsMpEng.exe,bare-name,MsMpEng.exe,no
+rules/windows/process_access/proc_access_win_susp_direct_ntopenprocess_call.yml,process_access,Potential Direct Syscall of NtOpenProcess,SourceImage|endswith,\Yammer.exe,bare-name,Yammer.exe,no
+rules/windows/process_access/proc_access_win_svchost_credential_dumping.yml,process_access,Credential Dumping Attempt Via Svchost,SourceImage|endswith,\services.exe,bare-name,services.exe,no
+rules/windows/process_creation/proc_creation_win_arcsoc_susp_child_process.yml,process_creation,Suspicious ArcSOC.exe Child Process,Image|endswith,\cmd.exe,bare-name,cmd.exe,no
+rules/windows/process_creation/proc_creation_win_dns_susp_child_process.yml,process_creation,Unusual Child Process of dns.exe,Image|endswith,\conhost.exe,bare-name,conhost.exe,no
+rules/windows/process_creation/proc_creation_win_googleupdate_susp_child_process.yml,process_creation,Potentially Suspicious GoogleUpdate Child Process,Image|endswith,\setup.exe,bare-name,setup.exe,no
+rules/windows/process_creation/proc_creation_win_gup_arbitrary_binary_execution.yml,process_creation,Arbitrary Binary Execution Using GUP Utility,Image|endswith,\explorer.exe,bare-name,explorer.exe,no
+rules/windows/process_creation/proc_creation_win_gup_suspicious_execution.yml,process_creation,Suspicious GUP Usage,Image|contains,\Users\,user-writable,,no
+rules/windows/process_creation/proc_creation_win_java_manageengine_susp_child_process.yml,process_creation,Suspicious Child Process Of Manage Engine ServiceDesk,Image|endswith,\net.exe,bare-name,net.exe,no
+rules/windows/process_creation/proc_creation_win_lolbin_manage_bde.yml,process_creation,Potential Manage-bde.wsf Abuse To Proxy Execution,Image|endswith,\cmd.exe,bare-name,cmd.exe,no
+rules/windows/process_creation/proc_creation_win_office_onenote_susp_child_processes.yml,process_creation,Suspicious Microsoft OneNote Child Process,Image|endswith,\FileCoAuth.exe,bare-name,FileCoAuth.exe,no
+rules/windows/process_creation/proc_creation_win_office_spawn_exe_from_users_directory.yml,process_creation,Suspicious Binary In User Directory Spawned From Office Application,Image|endswith,\Teams.exe,bare-name,Teams.exe,no
+rules/windows/process_creation/proc_creation_win_provlaunch_potential_abuse.yml,process_creation,Potential Provlaunch.EXE Binary Proxy Execution Abuse,Image|endswith,\calc.exe,bare-name,calc.exe,no
+rules/windows/process_creation/proc_creation_win_registry_enumeration_for_credentials_cli.yml,process_creation,Enumeration for 3rd Party Creds From CLI,Image|endswith,\reg.exe,bare-name,reg.exe,no
+rules/windows/process_creation/proc_creation_win_regsvr32_susp_child_process.yml,process_creation,Potentially Suspicious Child Process Of Regsvr32,Image|endswith,\werfault.exe,bare-name,werfault.exe,no
+rules/windows/process_creation/proc_creation_win_remote_access_tools_renamed_meshagent_execution.yml,process_creation,Remote Access Tool - Renamed MeshAgent Execution - Windows,Image|endswith,\meshagent.exe,bare-name,meshagent.exe,yes
+rules/windows/process_creation/proc_creation_win_renamed_adfind.yml,process_creation,Renamed AdFind Execution,Image|endswith,\AdFind.exe,bare-name,AdFind.exe,yes
+rules/windows/process_creation/proc_creation_win_renamed_autohotkey.yml,process_creation,Renamed AutoHotkey.EXE Execution,Image|endswith,\AutoHotkey.exe,bare-name,AutoHotkey.exe,yes
+rules/windows/process_creation/proc_creation_win_renamed_autoit.yml,process_creation,Renamed AutoIt Execution,Image|endswith,\AutoIt.exe,bare-name,AutoIt.exe,yes
+rules/windows/process_creation/proc_creation_win_renamed_binary.yml,process_creation,Potential Defense Evasion Via Binary Rename,Image|endswith,\cmd.exe,bare-name,cmd.exe,yes
+rules/windows/process_creation/proc_creation_win_renamed_binary_highly_relevant.yml,process_creation,Potential Defense Evasion Via Rename Of Highly Relevant Binaries,Image|endswith,\certutil.exe,bare-name,certutil.exe,yes
+rules/windows/process_creation/proc_creation_win_renamed_boinc.yml,process_creation,Renamed BOINC Client Execution,Image|endswith,\BOINC.exe,bare-name,BOINC.exe,yes
+rules/windows/process_creation/proc_creation_win_renamed_browsercore.yml,process_creation,Renamed BrowserCore.EXE Execution,Image|endswith,\BrowserCore.exe,bare-name,BrowserCore.exe,yes
+rules/windows/process_creation/proc_creation_win_renamed_cloudflared.yml,process_creation,Renamed Cloudflared.EXE Execution,Image|endswith,\cloudflared.exe,bare-name,cloudflared.exe,yes
+rules/windows/process_creation/proc_creation_win_renamed_createdump.yml,process_creation,Renamed CreateDump Utility Execution,Image|endswith,\createdump.exe,bare-name,createdump.exe,yes
+rules/windows/process_creation/proc_creation_win_renamed_dctask64.yml,process_creation,Renamed ZOHO Dctask64 Execution,Image|endswith,\dctask64.exe,bare-name,dctask64.exe,yes
+rules/windows/process_creation/proc_creation_win_renamed_ftp.yml,process_creation,Renamed FTP.EXE Execution,Image|endswith,\ftp.exe,bare-name,ftp.exe,yes
+rules/windows/process_creation/proc_creation_win_renamed_gpg4win.yml,process_creation,Renamed Gpg.EXE Execution,Image|endswith,\gpg.exe,bare-name,gpg.exe,yes
+rules/windows/process_creation/proc_creation_win_renamed_jusched.yml,process_creation,Renamed Jusched.EXE Execution,Image|endswith,\jusched.exe,bare-name,jusched.exe,yes
+rules/windows/process_creation/proc_creation_win_renamed_mavinject.yml,process_creation,Renamed Mavinject.EXE Execution,Image|endswith,\mavinject32.exe,bare-name,mavinject32.exe,yes
+rules/windows/process_creation/proc_creation_win_renamed_megasync.yml,process_creation,Renamed MegaSync Execution,Image|endswith,\megasync.exe,bare-name,megasync.exe,yes
+rules/windows/process_creation/proc_creation_win_renamed_msdt.yml,process_creation,Renamed Msdt.EXE Execution,Image|endswith,\msdt.exe,bare-name,msdt.exe,yes
+rules/windows/process_creation/proc_creation_win_renamed_msteams.yml,process_creation,Renamed Microsoft Teams Execution,Image|endswith,\msteams.exe,bare-name,msteams.exe,yes
+rules/windows/process_creation/proc_creation_win_renamed_netsupport_rat.yml,process_creation,Renamed NetSupport RAT Execution,Image|endswith,\client32.exe,bare-name,client32.exe,yes
+rules/windows/process_creation/proc_creation_win_renamed_nircmd.yml,process_creation,Renamed NirCmd.EXE Execution,Image|endswith,\nircmd.exe,bare-name,nircmd.exe,yes
+rules/windows/process_creation/proc_creation_win_renamed_office_processes.yml,process_creation,Renamed Office Binary Execution,Image|endswith,\EXCEL.exe,bare-name,EXCEL.exe,yes
+rules/windows/process_creation/proc_creation_win_renamed_paexec.yml,process_creation,Renamed PAExec Execution,Image|endswith,\paexec.exe,bare-name,paexec.exe,yes
+rules/windows/process_creation/proc_creation_win_renamed_pingcastle.yml,process_creation,Renamed PingCastle Binary Execution,Image|endswith,\PingCastleReporting.exe,bare-name,PingCastleReporting.exe,yes
+rules/windows/process_creation/proc_creation_win_renamed_plink.yml,process_creation,Renamed Plink Execution,Image|endswith,\plink.exe,bare-name,plink.exe,yes
+rules/windows/process_creation/proc_creation_win_renamed_pressanykey.yml,process_creation,Visual Studio NodejsTools PressAnyKey Renamed Execution,Image|endswith,\Microsoft.NodejsTools.PressAnyKey.exe,bare-name,Microsoft.NodejsTools.PressAnyKey.exe,yes
+rules/windows/process_creation/proc_creation_win_renamed_rundll32_dllregisterserver.yml,process_creation,Potential Renamed Rundll32 Execution,Image|endswith,\rundll32.exe,bare-name,rundll32.exe,yes
+rules/windows/process_creation/proc_creation_win_renamed_rurat.yml,process_creation,Renamed Remote Utilities RAT (RURAT) Execution,Image|endswith,\rutserv.exe,bare-name,rutserv.exe,yes
+rules/windows/process_creation/proc_creation_win_renamed_schtasks_execution.yml,process_creation,Renamed Schtasks Execution,Image|endswith,\schtasks.exe,bare-name,schtasks.exe,yes
+rules/windows/process_creation/proc_creation_win_renamed_sysinternals_debugview.yml,process_creation,Renamed SysInternals DebugView Execution,Image|endswith,\Dbgview.exe,bare-name,Dbgview.exe,yes
+rules/windows/process_creation/proc_creation_win_renamed_sysinternals_procdump.yml,process_creation,Renamed ProcDump Execution,Image|endswith,\procdump.exe,bare-name,procdump.exe,yes
+rules/windows/process_creation/proc_creation_win_renamed_sysinternals_sdelete.yml,process_creation,Renamed Sysinternals Sdelete Execution,Image|endswith,\sdelete.exe,bare-name,sdelete.exe,yes
+rules/windows/process_creation/proc_creation_win_renamed_vmnat.yml,process_creation,Renamed Vmnat.exe Execution,Image|endswith,\vmnat.exe,bare-name,vmnat.exe,yes
+rules/windows/process_creation/proc_creation_win_renamed_whoami.yml,process_creation,Renamed Whoami Execution,Image|endswith,\whoami.exe,bare-name,whoami.exe,yes
+rules/windows/process_creation/proc_creation_win_schtasks_appdata_local_system.yml,process_creation,Suspicious Schtasks Execution AppData Folder,Image|endswith,\schtasks.exe,bare-name,schtasks.exe,no
+rules/windows/process_creation/proc_creation_win_schtasks_system.yml,process_creation,Schtasks Creation Or Modification With SYSTEM Privileges,Image|endswith,\schtasks.exe,bare-name,schtasks.exe,no
+rules/windows/process_creation/proc_creation_win_sdiagnhost_susp_child.yml,process_creation,Sdiagnhost Calling Suspicious Child Process,Image|endswith,\cmd.exe,bare-name,cmd.exe,no
+rules/windows/process_creation/proc_creation_win_sndvol_susp_child_processes.yml,process_creation,Uncommon Child Processes Of SndVol.exe,Image|endswith,\rundll32.exe,bare-name,rundll32.exe,no
+rules/windows/process_creation/proc_creation_win_susp_bad_opsec_sacrificial_processes.yml,process_creation,Bad Opsec Defaults Sacrificial Processes With Improper Arguments,Image|endswith,\rundll32.exe,bare-name,rundll32.exe,no
+rules/windows/process_creation/proc_creation_win_susp_child_process_as_system_.yml,process_creation,Suspicious Child Process Created as System,Image|endswith,\rundll32.exe,bare-name,rundll32.exe,no
+rules/windows/process_creation/proc_creation_win_susp_electron_app_children.yml,process_creation,Suspicious Electron Application Child Processes,Image|endswith,\cmd.exe,bare-name,cmd.exe,no
+rules/windows/process_creation/proc_creation_win_susp_elevated_system_shell_uncommon_parent.yml,process_creation,Elevated System Shell Spawned From Uncommon Parent Location,Image|endswith,\cmd.exe,bare-name,cmd.exe,no
+rules/windows/process_creation/proc_creation_win_susp_execution_path.yml,process_creation,Process Execution From A Potentially Suspicious Folder,Image|startswith,C:\Users\Public\IBM\ClientSolutions\Start_Programs\,user-writable,,no
+rules/windows/process_creation/proc_creation_win_susp_gather_network_info_execution.yml,process_creation,Suspicious Reconnaissance Activity Via GatherNetworkInfo.VBS,Image|endswith,\cscript.exe,bare-name,cscript.exe,no
+rules/windows/process_creation/proc_creation_win_susp_inline_win_api_access.yml,process_creation,Potential WinAPI Calls Via CommandLine,Image|endswith,\MpCmdRun.exe,bare-name,MpCmdRun.exe,no
+rules/windows/process_creation/proc_creation_win_susp_non_exe_image.yml,process_creation,Execution of Suspicious File Type Extension,Image|contains|all,\AppData\Local\Packages\,user-writable,,no
+rules/windows/process_creation/proc_creation_win_susp_ntfs_short_name_path_use_image.yml,process_creation,Use Short Name Path in Image,Image|contains|all,\AppData\,user-writable,,no
+rules/windows/process_creation/proc_creation_win_susp_ntfs_short_name_use_image.yml,process_creation,Use NTFS Short Name in Image,Image|endswith,\VCREDI~1.EXE,bare-name,VCREDI~1.EXE,no
+rules/windows/process_creation/proc_creation_win_susp_parents.yml,process_creation,Suspicious Process Parents,Image|endswith,\WerFault.exe,bare-name,WerFault.exe,no
+rules/windows/process_creation/proc_creation_win_susp_shell_spawn_susp_program.yml,process_creation,Windows Shell/Scripting Processes Spawning Suspicious Programs,Image|endswith,\mshta.exe,bare-name,mshta.exe,no
+rules/windows/process_creation/proc_creation_win_susp_system_exe_anomaly.yml,process_creation,System File Execution Location Anomaly,Image|startswith,\wsl.exe,bare-name,wsl.exe,no
+rules/windows/process_creation/proc_creation_win_susp_system_user_anomaly.yml,process_creation,Suspicious SYSTEM User Process Creation,Image|endswith,\PING.EXE,bare-name,PING.EXE,no
+rules/windows/process_creation/proc_creation_win_susp_userinit_child.yml,process_creation,Suspicious Userinit Child Process,Image|endswith,\explorer.exe,bare-name,explorer.exe,no
+rules/windows/process_creation/proc_creation_win_uac_bypass_hijacking_firwall_snap_in.yml,process_creation,UAC Bypass via Windows Firewall Snap-In Hijack,Image|endswith,\WerFault.exe,bare-name,WerFault.exe,no
+rules/windows/process_creation/proc_creation_win_uac_bypass_icmluautil.yml,process_creation,UAC Bypass via ICMLuaUtil,Image|endswith,\WerFault.exe,bare-name,WerFault.exe,no
+rules/windows/process_creation/proc_creation_win_uac_bypass_wsreset.yml,process_creation,Bypass UAC via WSReset.exe,Image|endswith,\conhost.exe,bare-name,conhost.exe,no
+rules/windows/process_creation/proc_creation_win_vmware_vmtoolsd_susp_child_process.yml,process_creation,VMToolsd Suspicious Child Process,Image|endswith,\cmd.exe,bare-name,cmd.exe,no
+rules/windows/process_creation/proc_creation_win_vscode_tunnel_renamed_execution.yml,process_creation,Renamed Visual Studio Code Tunnel Execution,Image|endswith,\code-tunnel.exe,bare-name,code-tunnel.exe,yes
+rules/windows/process_creation/proc_creation_win_winrar_uncommon_folder_execution.yml,process_creation,WinRAR Execution in Non-Standard Folder,Image|endswith,\UnRAR.exe,bare-name,UnRAR.exe,no
+rules/windows/process_creation/proc_creation_win_wmiprvse_spawning_process.yml,process_creation,WmiPrvSE Spawned A Process,Image|endswith,\WmiPrvSE.exe,bare-name,WmiPrvSE.exe,no
+rules/windows/process_creation/proc_creation_win_wmiprvse_susp_child_processes.yml,process_creation,Suspicious WmiPrvSE Child Process,Image|endswith,\WerFault.exe,bare-name,WerFault.exe,no
+rules/windows/process_creation/proc_creation_win_wscript_cscript_susp_child_processes.yml,process_creation,Cscript/Wscript Potentially Suspicious Child Process,Image|endswith,\rundll32.exe,bare-name,rundll32.exe,no
+rules/windows/process_creation/proc_creation_win_wsl_binary_hijack_execution.yml,process_creation,Suspicious WSL Binary Hijack via Proxy Execution,Image|startswith,C:\Users\,user-writable,,no
+rules/windows/process_tampering/proc_tampering_susp_process_hollowing.yml,process_tampering,Potential Process Hollowing Activity,Image|contains,\opera.exe,bare-name,opera.exe,no
+rules/windows/raw_access_thread/raw_access_thread_susp_disk_access_using_uncommon_tools.yml,raw_access_thread,Potential Defense Evasion Via Raw Disk Access By Uncommon Tools,Image|endswith,\MsMpEng.exe,bare-name,MsMpEng.exe,no
+rules/windows/registry/registry_delete/registry_delete_removal_com_hijacking_registry_key.yml,registry,Removal of Potential COM Hijacking Registry Keys,Image|endswith,\Dropbox.exe,bare-name,Dropbox.exe,no
+rules/windows/registry/registry_event/registry_event_modify_screensaver_binary_path.yml,registry,Path To Screensaver Binary Modified,Image|endswith,\rundll32.exe,bare-name,rundll32.exe,no
+rules/windows/registry/registry_event/registry_event_susp_process_registry_modification.yml,registry,Registry Tampering by Potentially Suspicious Processes,Image|endswith,\wscript.exe,bare-name,wscript.exe,no
+rules/windows/registry/registry_set/registry_set_add_load_service_in_safe_mode.yml,registry,Registry Persistence via Service in Safe Mode,Image|endswith,\MBAMInstallerService.exe,bare-name,MBAMInstallerService.exe,no
+rules/windows/registry/registry_set/registry_set_asep_reg_keys_modification_currentversion.yml,registry,CurrentVersion Autorun Keys Modification,Image|endswith,\AppData\Local\Microsoft\OneDrive\Update\OneDriveSetup.exe,user-writable,,no
+rules/windows/registry/registry_set/registry_set_asep_reg_keys_modification_wow6432node.yml,registry,Wow6432Node CurrentVersion Autorun Keys Modification,Image|endswith,\VC_redist.x64.exe,bare-name,VC_redist.x64.exe,no
+rules/windows/registry/registry_set/registry_set_creation_service_susp_folder.yml,registry,Service Binary in Suspicious Folder,Image|contains|all,\Temp\,user-writable,,no
+rules/windows/registry/registry_set/registry_set_desktop_background_change.yml,registry,Potentially Suspicious Desktop Background Change Via Registry,Image|endswith,\svchost.exe,bare-name,svchost.exe,no
+rules/windows/registry/registry_set/registry_set_disabled_tamper_protection_on_microsoft_defender.yml,registry,Disable Tamper Protection on Windows Defender,Image|endswith,\MsMpEng.exe,bare-name,MsMpEng.exe,no
+rules/windows/registry/registry_set/registry_set_internet_explorer_disable_first_run_customize.yml,registry,Internet Explorer DisableFirstRunCustomize Enabled,Image|contains|all,\Temp\,user-writable,,no
+rules/windows/registry/registry_set/registry_set_pua_sysinternals_renamed_execution_via_eula.yml,registry,Suspicious Execution Of Renamed Sysinternals Tools - Registry,Image|endswith,\ADExplorer.exe,bare-name,ADExplorer.exe,yes
+rules/windows/registry/registry_set/registry_set_renamed_sysinternals_eula_accepted.yml,registry,Usage of Renamed Sysinternals Tools - RegistrySet,Image|endswith,\PsExec.exe,bare-name,PsExec.exe,yes
